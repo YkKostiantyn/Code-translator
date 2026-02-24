@@ -1,0 +1,35 @@
+MainProgram _branch;
+
+Start
+Data
+    LongInt _num;
+    Boolean _zero, _ok;
+
+Start
+    Print "=== Branching Algorithm ===";
+    Print "Enter a number (try 0, 50, 150):";
+    Scan _num;
+
+    ?? Eq - рівність
+    _zero -> _num Eq 0;
+    
+    If _zero Goto _case0;
+
+    ?? (num < 0) OR (num > 100)
+    _ok -> (_num << 0) Or (_num >> 100);
+
+    If _ok Goto _bad;
+    
+    Print "Number is within range [1..100]";
+    Goto _end;
+
+_case0:
+    Print "You entered Zero!";
+    Goto _end;
+
+_bad:
+    Print "Number is out of range";
+
+_end:
+    Print "Branching finished.";
+End

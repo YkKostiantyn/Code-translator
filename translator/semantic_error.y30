@@ -1,0 +1,14 @@
+MainProgram _test2;
+
+Start
+Data
+    LongInt _i;
+    Real _r;
+
+Start
+    Scan _r;
+    
+    ?? Синтаксично вірно.
+    ?? Семантично: Оператор Mod вимагає цілих чисел (LongInt), а _r - це Real.
+    _i -> _r Mod 2; 
+End

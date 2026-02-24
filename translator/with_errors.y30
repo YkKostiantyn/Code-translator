@@ -1,0 +1,35 @@
+MainProgram _main;
+
+Start
+Data
+    LongInt _i, _j, _arr[3], _sum;
+    Real _r;
+    Boolean _flag;
+
+    ?? Додаємо перший літерал
+    Print "Program Started";
+
+    Scan _i;
+    _arr[0] -> _i;
+    _arr[1] -> _i + 1;
+    _arr[2] -> _arr[1] Mul 2 - 1;
+    _sum -> _arr[0] + _arr[1] + _arr[2];
+    _r -> _sum Div 2;
+    _flag -> !(_sum Ne 0 And _arr[2] >> _arr[0]) Or (_arr[1] << _arr[2]);
+
+_label:
+    For _j -> 0 To 2
+        _sum -> _sum + _arr[_j] Mod 3;
+    Next _j;
+
+    If _flag Or _sum Eq _arr[2] Goto _exit;
+    Goto _label;
+
+_exit:
+    ?? Додаємо другий літерал перед виводом суми
+    Print "Sum result:";
+    Print _sum;
+    
+    ?? Додаємо третій літерал
+    Print "End of work";
+End

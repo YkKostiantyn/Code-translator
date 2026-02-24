@@ -1,0 +1,30 @@
+MainProgram _linear;
+
+Start
+Data
+    LongInt _a, _b, _res, _dres;
+    Real _pi, _rad, _area;
+
+Start
+    Print "=== Linear Algorithm ===";
+    
+    Print "Enter number A:";
+    Scan _a;
+    
+    _b -> -10;
+    
+    _res -> _a Mul _b + 10;
+    Print "Result (A * -10 + 10):";
+    Print _res;
+
+    ?? --- REAL ---
+    _pi -> 3.14;
+    _rad -> 5.5;
+    
+    _area -> _pi Mul _rad Mul _rad;
+    
+    Print "Circle Area (Real type):";
+    Print _area;
+    
+    Print "Linear program finished.";
+End

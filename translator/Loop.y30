@@ -1,0 +1,36 @@
+MainProgram _loop;
+
+Start
+Data
+    LongInt _i, _n, _sum, _arr[10];
+
+Start
+    Print "=== Cyclic Algorithm ===";
+    Print "Enter N (loop limit, e.g. 5):";
+    Scan _n;
+    
+    _sum -> 0;
+
+    For _i -> 1 To _n
+        Start
+            _arr[_i] -> _i Mul 10;
+            
+            ?? Mod - остача
+            If _i Mod 2 Ne 0 Goto _add;
+            
+            Print "Skipping even index...";
+            Goto _next;
+
+_add:
+            _sum -> _sum + _arr[_i];
+            Print "Added odd index value.";
+
+_next:
+            ?? Пропуск ітерації
+        End
+    Next _i;
+
+    Print "Final Sum (of odd steps):";
+    Print _sum;
+    Print "Loop finished.";
+End
